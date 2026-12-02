@@ -1,0 +1,12 @@
+# ninja log v5
+74	274	8166855211203155	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	fbad9bc346933ea4
+276	416	8166855212558118	C:/Users/joann/Downloads/Create-with-VR-U6_20260729_021619 (1)/VR Room Project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5l28m2x5/obj/arm64-v8a/libswappywrapper.so	b37bdec15f0c2fa5
+26	1260	8166855220960241	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	2e166f6c7b758ee2
+44	1268	8166855221035922	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	9cbd356339df1d3
+18	1274	8166855221137595	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	d3f7087edeba5a26
+64	1302	8166855221412992	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	c34444aacdf34c84
+2	1320	8166855221631136	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	8c4eff4c286cb84b
+54	1408	8166855222514110	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	1e5c7f29221da8b5
+35	1509	8166855223524381	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	6578024167a0cc7e
+10	1595	8166855224313819	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	d293a6cb495c4b4c
+1595	1690	8166855225319023	C:/Users/joann/Downloads/Create-with-VR-U6_20260729_021619 (1)/VR Room Project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5l28m2x5/obj/arm64-v8a/libgame.so	d840d0db7d82b5bb
